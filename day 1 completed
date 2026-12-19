@@ -1,0 +1,9 @@
+# Date: December 19, 2026 - Day 1 of 100
+# Topic: Print Statements, Comments & Newline Formatting
+
+print("DURGAM VIGNESH YADAV")
+print("College: B.Tech (CSD - 1st Semester)")
+print("Goal: Crack a Python Internship in 100 Days")
+
+# Bonus: 3-line motivational motto using \n in a single print()
+print("\n1 Hour Every Day.\nConsistency Beats Talent.\nBuilding My Future From Scratch.")
