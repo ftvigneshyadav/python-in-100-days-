@@ -1,0 +1,6 @@
+item = input("Item name: ")
+unit_price = float(input("Price (INR): "))
+qty = int(input("Quantity: "))
+
+subtotal = unit_price * qty
+print(f"{qty} x {item} = INR {subtotal:.2f}")
